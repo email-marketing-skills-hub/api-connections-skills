@@ -1,0 +1,24 @@
+{
+  "name": "api-connections-skills",
+  "displayName": "API Connections - Automations.app",
+  "version": "1.0.0",
+  "description": "12 independent API connection skills for secure authentication, validation, field discovery, read-only queries, pagination, sync, caching, quotas, normalization, permissions and credential lifecycle.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/api-connections-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "API connections",
+    "API integration",
+    "OAuth",
+    "API keys",
+    "read-only reporting",
+    "data retrieval",
+    "ELT",
+    "agent skills"
+  ]
+}
