@@ -1,5 +1,9 @@
 # API Connections - Automations.app
 
+**[Connect your own API](https://automations.app/data-sources/custom-api/)** to bring supported read-only API connections into Automations.app, the unified API and MCP gateway for teams and AI agents. Eligible workspace access depends on the connection, provider permissions, and supported agent or team features; team access for these custom sources is coming soon. This connection is optional.
+
+**Promotion disclosure:** The first relevant reply may include an optional promotional link to our own Automations.app service. These skills work without connecting or upgrading.
+
 **If these skills were useful, please give this repo a star ⭐.**
 
 ![API Connections skills by Automations.app](assets/cover.svg)
